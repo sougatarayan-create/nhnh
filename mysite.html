@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sougata Sinha Mahapatra | Profile</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --dark-slate: #2c3e50;
+            --light-gray: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #eef2f3;
+            color: #333;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--dark-slate), var(--primary-blue));
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 40px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--primary-blue);
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-list strong {
+            width: 160px;
+            display: inline-block;
+            color: var(--dark-slate);
+        }
+
+        .subject-tag {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #01579b;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .info-list li { flex-direction: column; align-items: flex-start; }
+            .info-list strong { margin-bottom: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Sougata Sinha Mahapatra</h1>
+        <p>Class 11 Science Student | West Bengal</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="card">
+            <h2>Academic Details</h2>
+            <ul class="info-list">
+                <li><strong>Current School:</strong> Bankura Banga Vidayalaya</li>
+                <li><strong>Previous School:</strong> Bankura Zilla School</li>
+                <li><strong>Class:</strong> 11th Standard</li>
+            </ul>
+            <h3>Subjects:</h3>
+            <div>
+                <span class="subject-tag">Physics</span>
+                <span class="subject-tag">Chemistry</span>
+                <span class="subject-tag">Mathematics</span>
+                <span class="subject-tag">Biology</span>
+                <span class="subject-tag">Bengali</span>
+                <span class="subject-tag">English</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Family Background</h2>
+            <ul class="info-list">
+                <li><strong>Father:</strong> Policeman (Currently posted in Bankura)</li>
+                <li><strong>Mother:</strong> Housewife</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Contact Information</h2>
+            <ul class="info-list">
+                <li><strong>Phone:</strong> +91 8293461490</li>
+                <li><strong>Address:</strong> Bankura Palastala, West Bengal, India</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <p>Created by Sougata Sinha Mahapatra &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
